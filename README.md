@@ -2,7 +2,7 @@
   <img src="./assets/pianopiano.gif" alt="Dark concert hall grand piano with rain and green sparks" width="100%" />
 </p>
 
-### Credentials & Specialties
+
 
 ![RPT](https://img.shields.io/badge/RPT-Registered%20Piano%20Technician-3B2F2F?style=flat-square)
 ![Steinway NY Training - Concert Service](https://img.shields.io/badge/Steinway%20NY%20Training-Concert%20Service-1F2937?style=flat-square)
