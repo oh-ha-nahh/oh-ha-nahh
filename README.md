@@ -7,7 +7,7 @@
 ![RPT](https://img.shields.io/badge/RPT-Registered%20Piano%20Technician-3B2F2F?style=flat-square)
 ![Affiliation](https://img.shields.io/badge/Affiliation-Piano%20Technicians%20Guild-24292E?style=flat-square)
 ![Steinway NY Factory Training](https://img.shields.io/badge/Steinway%20NY%20Factory%20Training-Concert%20Service%20--%20Damper%20Installation%20--%20Tuning%20%26%20Tone%20Production-1F2937?style=flat-square)
-![Yamaha - Yamaha Piano Service Seminar](https://img.shields.io/badge/Yamaha-Yamaha%20Piano%20Service%20Seminar-262B33?style=flat-square)
+![Yamaha - Performance Piano Service Seminar](https://img.shields.io/badge/Yamaha-Perfemance%20Piano%20Service%20Seminar-262B33?style=flat-square)
 ![Shigeru Kawai Technical Seminar](https://img.shields.io/badge/Shigeru%20Kawai-Technical%20Seminar-2D2A26?style=flat-square)
 ![Pace](https://img.shields.io/badge/Pace-~1%2C500%20Aural%20Tunings%20%2F%20Year%20%2B%20Other%20Piano%20Technical%20Services-252A30?style=flat-square)
 ![Pacing](https://img.shields.io/badge/Pacing-Slow%20is%20Smooth%2C%20Smooth%20is%20Fast-1C2127?style=flat-square)
