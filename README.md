@@ -15,5 +15,5 @@
 ![Pacing](https://img.shields.io/badge/Pacing-Smooth%20is%20Slow%2C%20Slow%20is%20Fast-1C2127?style=flat-square)
 ![Shop](https://img.shields.io/badge/Shop-Custom%20Tools-24292E?style=flat-square)
 ![Learning](https://img.shields.io/badge/Mindset-Still%20Learning%20Like%20Day%20One-2C3539?style=flat-square)
-![Fixed Gear](https://img.shields.io/badge/Fixed-53x18%20--%20~10k%20Miles%20%2F%20Year-1C2127?style=flat-square)
-![Road](https://img.shields.io/badge/Road-Heat%20--%20Cold%20--%20Ice%20--%20Snow%20--%20Rain%20--%20Human%20Powered%20--%20No%20Coasting-2D2A26?style=flat-square)
+![Fixed Gear](https://img.shields.io/badge/Fixed-53x18%20--%20~10k%20Miles%20%2F%20Year%20--%20Human%20Powered%20--%20No%20Coasting-1C2127?style=flat-square)
+![Road](https://img.shields.io/badge/Road-Heat%20--%20Cold%20--%20Ice%20--%20Snow%20--%20Rain-2D2A26?style=flat-square)
