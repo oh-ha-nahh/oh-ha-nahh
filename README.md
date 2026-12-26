@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Steinway%20NY%20Factory%20Training-Concert%20Service%20--%20Damper%20Installation-1F2937?style=flat-square" alt="Steinway NY Factory Training" />
   <img src="https://img.shields.io/badge/Yamaha-Performance%20Piano%20Service%20Seminar-262B33?style=flat-square" alt="Yamaha - Performance Piano Service Seminar" />
   <img src="https://img.shields.io/badge/Shigeru%20Kawai-Technical%20Seminar-2D2A26?style=flat-square" alt="Shigeru Kawai Technical Seminar" />
-  <img src="https://img.shields.io/badge/Pace-~1%2C500%20Aural%20Tunings%20%2F%20yr%20%2B%20Other%20Piano%20Technical%20Services-252A30?style=flat-square" alt="Pace" />
+  <img src="https://img.shields.io/badge/Pace-~1%2C500%20Aural%20Tunings%2Fyr%20%2B%20Other%20Piano%20Technical%20Services-252A30?style=flat-square" alt="Pace" />
   <img src="https://img.shields.io/badge/Pacing-Slow%20is%20Smooth%2C%20Smooth%20is%20Fast-1C2127?style=flat-square" alt="Pacing" />
   <img src="https://img.shields.io/badge/Shop-Custom%20Tools-24292E?style=flat-square" alt="Shop" />
   <img src="https://img.shields.io/badge/Mindset-Still%20Learning%20Like%20Day%201-2C3539?style=flat-square" alt="Learning" />
