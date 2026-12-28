@@ -17,7 +17,7 @@
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
         line-height: 1.6;
       }
-      a[id], [id^="ref-"], [id^="cad-"], th[id], td[id] {
+      a[id], span[id], [id^="ref-"], [id^="cad-"] {
         scroll-margin-top: 64px;
       }
       .top-nav {
@@ -72,7 +72,7 @@
         background: #161b22;
         border: 1px solid #30363d;
         border-radius: 8px;
-        min-width: 230px;
+        min-width: 240px;
         box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
         z-index: 1001;
         overflow: hidden;
@@ -192,7 +192,7 @@
   </head>
   <body>
     <nav class="top-nav">
-      <a class="top-nav-brand" href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/">
+      <a class="top-nav-brand" href="https://oh-ha-nahh.github.io/oh-ha-nahh/">
         🎹 oh-ha-nahh · RPT Bench Notes
       </a>
       <div class="nav-dropdown" id="navMenu">
@@ -201,7 +201,7 @@
         </button>
         <div class="nav-dropdown-content">
           <div class="nav-section-label">Navigation</div>
-          <a href="https://oh-ha-nahh.github.io/">🏠 Main Profile Page</a>
+          <a href="https://oh-ha-nahh.github.io/oh-ha-nahh/">🏠 Main Profile Page</a>
           <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/">🔩 NY Steinway Fastener Guide</a>
           <a href="https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners/discussions">💬 Hardware Sightings (Discussions)</a>
           <div class="nav-section-label">GitHub</div>
@@ -215,7 +215,7 @@
     </main>
 
     <footer>
-      Maintained by <a href="https://oh-ha-nahh.github.io/">oh-ha-nahh (RPT)</a>
+      Maintained by <a href="https://oh-ha-nahh.github.io/oh-ha-nahh/">oh-ha-nahh (RPT)</a>
     </footer>
 
     <script>
@@ -224,21 +224,6 @@
         if (menu && !menu.contains(e.target)) {
           menu.classList.remove('open');
         }
-      });
-
-      document.addEventListener('DOMContentLoaded', function() {
-        const headers = document.querySelectorAll('#main_content th');
-        headers.forEach(function(th) {
-          const text = th.textContent.trim();
-          const cadMatch = text.match(/^#(\d+)\s*·/);
-          if (cadMatch && !document.getElementById('cad-' + cadMatch[1])) {
-            th.id = 'cad-' + cadMatch[1];
-          }
-          const refMatch = text.match(/^#(\d+)\b/);
-          if (refMatch && !cadMatch && !document.getElementById('ref-' + refMatch[1])) {
-            th.id = 'ref-' + refMatch[1];
-          }
-        });
       });
     </script>
   </body>
