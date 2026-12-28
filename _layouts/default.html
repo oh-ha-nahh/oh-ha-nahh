@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, maximum-scale=2">
+    <title>{{ page.title | default: site.title }}</title>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      html, body {
+        background-color: #0d1117 !important;
+        color: #c9d1d9 !important;
+        margin: 0;
+        padding: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.6;
+      }
+      a[id], [id^="ref-"], [id^="cad-"], th[id], td[id] {
+        scroll-margin-top: 64px;
+      }
+      .top-nav {
+        background: #161b22;
+        border-bottom: 1px solid #30363d;
+        padding: 10px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+      .top-nav-brand {
+        color: #e6edf3 !important;
+        font-weight: 600;
+        font-size: 14px;
+        text-decoration: none;
+        letter-spacing: 0.3px;
+      }
+      .top-nav-brand:hover {
+        color: #58a6ff !important;
+        text-decoration: none;
+      }
+      .nav-dropdown {
+        position: relative;
+        display: inline-block;
+      }
+      .nav-dropbtn {
+        background: #21262d;
+        color: #e6edf3;
+        border: 1px solid #363b42;
+        border-radius: 6px;
+        padding: 6px 12px;
+        font-size: 13px;
+        font-weight: 500;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .nav-dropbtn:hover {
+        background: #30363d;
+        border-color: #8b949e;
+      }
+      .nav-dropdown-content {
+        display: none;
+        position: absolute;
+        right: 0;
+        top: 100%;
+        margin-top: 6px;
+        background: #161b22;
+        border: 1px solid #30363d;
+        border-radius: 8px;
+        min-width: 230px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+        z-index: 1001;
+        overflow: hidden;
+      }
+      .nav-dropdown.open .nav-dropdown-content {
+        display: block;
+      }
+      .nav-dropdown-content a {
+        color: #c9d1d9 !important;
+        padding: 10px 14px;
+        text-decoration: none;
+        display: block;
+        font-size: 13px;
+        border-bottom: 1px solid #21262d;
+      }
+      .nav-dropdown-content a:last-child {
+        border-bottom: none;
+      }
+      .nav-dropdown-content a:hover {
+        background: #21262d;
+        color: #58a6ff !important;
+      }
+      .nav-section-label {
+        padding: 6px 14px;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        color: #8b949e;
+        background: #0d1117;
+        border-bottom: 1px solid #21262d;
+      }
+      #main_content {
+        max-width: 1060px;
+        margin: 0 auto;
+        padding: 24px 20px 60px;
+        color: #c9d1d9 !important;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        color: #f0f6fc !important;
+        border-bottom: 1px solid #21262d;
+        padding-bottom: 6px;
+        margin-top: 28px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        background: #161b22 !important;
+        margin: 16px 0;
+        display: block;
+        overflow-x: auto;
+      }
+      th {
+        background: #21262d !important;
+        color: #f0f6fc !important;
+        border: 1px solid #30363d !important;
+        padding: 10px 12px;
+        text-align: left;
+      }
+      td {
+        background: #161b22 !important;
+        border: 1px solid #30363d !important;
+        color: #c9d1d9 !important;
+        padding: 10px 12px;
+        vertical-align: middle;
+      }
+      td img {
+        display: block;
+        max-width: 100%;
+        min-width: 140px;
+        height: auto;
+        border-radius: 4px;
+      }
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+      code, pre {
+        background: #161b22 !important;
+        color: #e6edf3 !important;
+        border: 1px solid #30363d !important;
+        border-radius: 6px;
+      }
+      code {
+        padding: 2px 6px;
+        font-size: 85%;
+      }
+      pre {
+        padding: 12px 16px;
+        overflow-x: auto;
+      }
+      pre code {
+        border: none !important;
+        padding: 0;
+      }
+      blockquote {
+        border-left: 3px solid #30363d !important;
+        color: #8b949e !important;
+        margin: 16px 0;
+        padding: 4px 16px;
+      }
+      a {
+        color: #58a6ff !important;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      footer {
+        background: #161b22;
+        border-top: 1px solid #30363d;
+        padding: 20px;
+        text-align: center;
+        color: #8b949e;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="top-nav">
+      <a class="top-nav-brand" href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/">
+        🎹 oh-ha-nahh · RPT Bench Notes
+      </a>
+      <div class="nav-dropdown" id="navMenu">
+        <button class="nav-dropbtn" onclick="document.getElementById('navMenu').classList.toggle('open')">
+          ☰ Menu ▾
+        </button>
+        <div class="nav-dropdown-content">
+          <div class="nav-section-label">Navigation</div>
+          <a href="https://oh-ha-nahh.github.io/">🏠 Main Profile Page</a>
+          <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/">🔩 NY Steinway Fastener Guide</a>
+          <a href="https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners/discussions">💬 Hardware Sightings (Discussions)</a>
+          <div class="nav-section-label">GitHub</div>
+          <a href="https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners">📁 Fastener CAD & Source Files</a>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main_content">
+      {{ content }}
+    </main>
+
+    <footer>
+      Maintained by <a href="https://oh-ha-nahh.github.io/">oh-ha-nahh (RPT)</a>
+    </footer>
+
+    <script>
+      document.addEventListener('click', function(e) {
+        const menu = document.getElementById('navMenu');
+        if (menu && !menu.contains(e.target)) {
+          menu.classList.remove('open');
+        }
+      });
+
+      document.addEventListener('DOMContentLoaded', function() {
+        const headers = document.querySelectorAll('#main_content th');
+        headers.forEach(function(th) {
+          const text = th.textContent.trim();
+          const cadMatch = text.match(/^#(\d+)\s*·/);
+          if (cadMatch && !document.getElementById('cad-' + cadMatch[1])) {
+            th.id = 'cad-' + cadMatch[1];
+          }
+          const refMatch = text.match(/^#(\d+)\b/);
+          if (refMatch && !cadMatch && !document.getElementById('ref-' + refMatch[1])) {
+            th.id = 'ref-' + refMatch[1];
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
