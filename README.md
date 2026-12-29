@@ -10,9 +10,9 @@
 <p align="center">
   <img src="https://img.shields.io/badge/RPT-Registered%20Piano%20Technician-3B2F2F?style=flat-square" alt="RPT" />
   <img src="https://img.shields.io/badge/Affiliation-Piano%20Technicians%20Guild-24292E?style=flat-square" alt="Affiliation" />
-  <img src="https://img.shields.io/badge/Steinway%20NY%20Factory%20Training-Concert%20Service%20--%20Damper%20Installation-1F2937?style=flat-square" alt="Steinway NY Factory Training" />
-  <img src="https://img.shields.io/badge/Yamaha-Performance%20Piano%20Service%20Seminar-262B33?style=flat-square" alt="Yamaha - Performance Piano Service Seminar" />
-  <img src="https://img.shields.io/badge/Shigeru%20Kawai-Technical%20Seminar-2D2A26?style=flat-square" alt="Shigeru Kawai Technical Seminar" />
+  <img src="https://img.shields.io/badge/Steinway-NY%20Factory%20Training%20--%202006%202008%202009%20%202010-1F2937?style=flat-square" alt="Steinway" />
+  <img src="https://img.shields.io/badge/Yamaha-US%20HQ%20Training%20--%202008%202012-262B33?style=flat-square" alt="Yamaha" />
+  <img src="https://img.shields.io/badge/Shigeru%20Kawai-US%20HQ%20Training%20--%202006-2D2A26?style=flat-square" alt="Shigeru Kawai" />
   <img src="https://img.shields.io/badge/Pace-~1%2C500%20Aural%20Tunings%2Fyr%20%2B%20Other%20Piano%20Technical%20Services-252A30?style=flat-square" alt="Pace" />
   <img src="https://img.shields.io/badge/Pacing-Slow%20is%20Smooth%2C%20Smooth%20is%20Fast-1C2127?style=flat-square" alt="Pacing" />
   <img src="https://img.shields.io/badge/Shop-Custom%20Tools-24292E?style=flat-square" alt="Shop" />
