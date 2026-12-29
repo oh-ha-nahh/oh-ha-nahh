@@ -104,11 +104,68 @@
         background: #0d1117;
         border-bottom: 1px solid #21262d;
       }
-      #main_content {
-        max-width: 1060px;
+      .profile-wrapper {
+        max-width: 1160px;
         margin: 0 auto;
-        padding: 24px 20px 60px;
+        padding: 32px 24px 60px;
+        display: flex;
+        align-items: flex-start;
+        gap: 36px;
+      }
+      .profile-sidebar {
+        width: 240px;
+        flex-shrink: 0;
+        position: sticky;
+        top: 76px;
+      }
+      .profile-avatar {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        border: 2px solid #30363d;
+        display: block;
+        margin-bottom: 16px;
+        object-fit: cover;
+      }
+      .profile-name {
+        font-size: 22px;
+        font-weight: 700;
+        color: #f0f6fc !important;
+        border-bottom: none !important;
+        padding-bottom: 0 !important;
+        margin: 0 0 6px 0 !important;
+        line-height: 1.25;
+      }
+      .profile-bio {
+        font-size: 14px;
+        color: #8b949e;
+        line-height: 1.45;
+        margin: 0;
+      }
+      #main_content {
+        flex: 1;
+        min-width: 0;
         color: #c9d1d9 !important;
+      }
+      @media (max-width: 768px) {
+        .profile-wrapper {
+          flex-direction: column;
+          align-items: center;
+          padding: 24px 16px 48px;
+          gap: 24px;
+        }
+        .profile-sidebar {
+          width: 100%;
+          position: static;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          text-align: center;
+        }
+        .profile-avatar {
+          width: 140px;
+          height: 140px;
+        }
       }
       h1, h2, h3, h4, h5, h6 {
         color: #f0f6fc !important;
@@ -210,9 +267,17 @@
       </div>
     </nav>
 
-    <main id="main_content">
-      {{ content }}
-    </main>
+    <div class="profile-wrapper">
+      <aside class="profile-sidebar">
+        <img class="profile-avatar" src="https://avatars.githubusercontent.com/u/142321186?v=4" alt="oh-ha-nahh">
+        <h1 class="profile-name">oh-ha-nahh</h1>
+        <p class="profile-bio">piano tech on 2 wheels, still learning like day 1</p>
+      </aside>
+
+      <main id="main_content">
+        {{ content }}
+      </main>
+    </div>
 
     <footer>
       Maintained by <a href="https://oh-ha-nahh.github.io/oh-ha-nahh/">oh-ha-nahh</a>
