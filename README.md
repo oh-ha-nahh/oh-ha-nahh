@@ -17,8 +17,8 @@
   <img src="https://img.shields.io/badge/Shigeru%20Kawai-US%20HQ%20Training%20--%202006-2D2A26?style=flat-square" alt="Shigeru Kawai" />
   <img src="https://img.shields.io/badge/Enthusiast-Tuning%20By%20Ear-252A30?style=flat-square" alt="Enthusiast" />
   <img src="https://img.shields.io/badge/Volunteer-RPT%20Exams-24292E?style=flat-square" alt="Volunteer" />
-  <img src="https://img.shields.io/badge/Coach-RPT%20Exam%20Prep-3B2F2F?style=flat-square" alt="Coach" />
   <img src="https://img.shields.io/badge/Shop-Custom%20Tools-24292E?style=flat-square" alt="Shop" />
   <img src="https://img.shields.io/badge/Fixed-53x18%20--%20700cx32mm-1C2127?style=flat-square" alt="Fixed Gear" />
   <img src="https://img.shields.io/badge/Road-Heat%20--%20Cold%20--%20Ice%20--%20Snow%20--%20Rain-2D2A26?style=flat-square" alt="Road" />
+  <img src="https://img.shields.io/badge/Coach-RPT%20Exam%20Prep-3B2F2F?style=flat-square" alt="Coach" />
 </p>
