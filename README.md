@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Pacing-Slow%20is%20Smooth%2C%20Smooth%20is%20Fast-1C2127?style=flat-square" alt="Pacing" />
   <img src="https://img.shields.io/badge/RPT-Registered%20Piano%20Technician%20--%20Piano%20Technicians%20Guild-3B2F2F?style=flat-square" alt="RPT" />
   <img src="https://img.shields.io/badge/CAUT-PTG%20--%20College%20and%20University%20Technicians-2D2A26?style=flat-square" alt="Community" />
-  <img src="https://img.shields.io/badge/Steinway-NY%20Factory%20Training%20--%202006%202008%202009%20%202010-1F2937?style=flat-square" alt="Steinway" />
+  <img src="https://img.shields.io/badge/Steinway-NY%20Factory%20Training%20--%202006%202008%202009%202010-1F2937?style=flat-square" alt="Steinway" />
   <img src="https://img.shields.io/badge/Yamaha-US%20HQ%20Training%20--%202008%202012-262B33?style=flat-square" alt="Yamaha" />
   <img src="https://img.shields.io/badge/Shigeru%20Kawai-US%20HQ%20Training%20--%202006-2D2A26?style=flat-square" alt="Shigeru Kawai" />
   <img src="https://img.shields.io/badge/Enthusiast-Tuning%20By%20Ear-252A30?style=flat-square" alt="Enthusiast" />
