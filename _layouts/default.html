@@ -564,7 +564,19 @@
           btn.addEventListener('click', () => setFrequency(parseFloat(btn.dataset.hz)));
         });
 
+
         toggleBtn.addEventListener('click', () => isRinging ? stopTone() : startTone());
+
+        // <-- ADD IT HERE (right before the closing })(); of the tuner script)
+        function handleBackgroundMute() {
+          if (isRinging) stopTone();
+        }
+
+        document.addEventListener('visibilitychange', () => {
+          if (document.hidden) handleBackgroundMute();
+        });
+
+        window.addEventListener('pagehide', handleBackgroundMute);
       })();
     </script>
   </body>
