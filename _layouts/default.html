@@ -173,6 +173,12 @@
           width: 140px;
           height: 140px;
         }
+        .tuner-card,
+        .memo-card {
+          width: 100%;
+          max-width: 340px;
+          box-sizing: border-box;
+        }
       }
       h1, h2, h3, h4, h5, h6 {
         color: #f0f6fc !important;
@@ -377,6 +383,96 @@
         color: #e6edf3;
         border: 1px solid #30363d;
       }
+            .memo-card {
+        margin-top: 12px;
+        padding: 12px 14px;
+        background: #0d1117;
+        border: 1px solid #21262d;
+        border-radius: 12px;
+        text-align: left;
+      }
+      .memo-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 8px;
+      }
+      .memo-status-wrap {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .memo-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #484f58;
+        transition: background 0.18s ease, box-shadow 0.18s ease;
+      }
+      .memo-dot.locked {
+        background: #3fb950;
+        box-shadow: 0 0 8px #3fb950;
+      }
+      .memo-status {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 10px;
+        color: #8b949e;
+      }
+      .memo-box {
+        width: 100%;
+        box-sizing: border-box;
+        min-height: 110px;
+        background: #161b22;
+        color: #e6edf3;
+        border: 1px solid #30363d;
+        border-radius: 8px;
+        padding: 8px 10px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.45;
+        resize: vertical;
+        outline: none;
+        transition: border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+      }
+      .memo-box:focus {
+        border-color: #484f58;
+      }
+      .memo-box.frozen {
+        background: #090c10;
+        border-color: #3fb950;
+        color: #c9d1d9;
+        cursor: default;
+        resize: none;
+        box-shadow: 0 0 18px rgba(63, 185, 80, 0.10);
+      }
+      .memo-actions {
+        display: flex;
+        gap: 6px;
+        margin-top: 8px;
+      }
+      .memo-btn {
+        flex: 1;
+        height: 34px;
+        background: #161b22;
+        color: #c9d1d9;
+        border: 1px solid #30363d;
+        border-radius: 7px;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.18s ease;
+      }
+      .memo-btn:hover {
+        background: #21262d;
+        color: #f0f6fc;
+      }
+      .memo-btn.freeze-active {
+        background: rgba(46, 160, 67, 0.12);
+        border-color: #3fb950;
+        color: #56d364;
+        box-shadow: 0 0 18px rgba(63, 185, 80, 0.18);
+      }
+
 </style>
   </head>
   <body>
@@ -421,6 +517,20 @@
             <button type="button" class="tuner-seg-btn active" data-hz="440.0">440</button>
             <button type="button" class="tuner-seg-btn" data-hz="441.0">441</button>
             <button type="button" class="tuner-seg-btn" data-hz="442.0">442</button>
+          </div>
+        </div>
+                <div class="memo-card" aria-label="Daily Hit List Memo">
+          <div class="memo-header">
+            <span class="tuner-tag">Hit List</span>
+            <div class="memo-status-wrap">
+              <span class="memo-dot" id="memoDot"></span>
+              <span class="memo-status" id="memoStatus">Editing</span>
+            </div>
+          </div>
+          <textarea class="memo-box" id="benchMemo" aria-label="Hit List Notes"></textarea>
+          <div class="memo-actions">
+            <button type="button" class="memo-btn" id="memoFreezeBtn">Lock</button>
+            <button type="button" class="memo-btn" id="memoExportBtn">Save .txt</button>
           </div>
         </div>
 
@@ -577,6 +687,70 @@
         });
 
         window.addEventListener('pagehide', handleBackgroundMute);
+      })();
+            (function() {
+        const TEXT_KEY = 'bench_hitlist_text_v1';
+        const LOCK_KEY = 'bench_hitlist_frozen_v1';
+
+        const box = document.getElementById('benchMemo');
+        const statusEl = document.getElementById('memoStatus');
+        const dotEl = document.getElementById('memoDot');
+        const freezeBtn = document.getElementById('memoFreezeBtn');
+        const exportBtn = document.getElementById('memoExportBtn');
+        if (!box || !freezeBtn) return;
+
+        let isFrozen = localStorage.getItem(LOCK_KEY) === 'true';
+        const savedText = localStorage.getItem(TEXT_KEY);
+        if (savedText !== null) box.value = savedText;
+
+        function applyFreezeState(frozen) {
+          isFrozen = frozen;
+          box.readOnly = frozen;
+          box.classList.toggle('frozen', frozen);
+          freezeBtn.classList.toggle('freeze-active', frozen);
+          if (dotEl) dotEl.classList.toggle('locked', frozen);
+
+          if (frozen) {
+            freezeBtn.textContent = 'Unlock';
+            statusEl.textContent = 'Locked';
+            statusEl.style.color = '#56d364';
+          } else {
+            freezeBtn.textContent = 'Lock';
+            statusEl.textContent = 'Editing';
+            statusEl.style.color = '#8b949e';
+          }
+        }
+
+        freezeBtn.addEventListener('click', () => {
+          if (!isFrozen) {
+            localStorage.setItem(TEXT_KEY, box.value);
+            localStorage.setItem(LOCK_KEY, 'true');
+            applyFreezeState(true);
+          } else {
+            localStorage.setItem(LOCK_KEY, 'false');
+            applyFreezeState(false);
+            box.focus();
+          }
+        });
+
+        if (exportBtn) {
+          exportBtn.addEventListener('click', () => {
+            localStorage.setItem(TEXT_KEY, box.value);
+            const today = new Date().toISOString().slice(0, 10);
+            const content = `# Bench Hit List (${today})\n\n${box.value.trim()}\n`;
+            const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `bench-hitlist-${today}.txt`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+          });
+        }
+
+        applyFreezeState(isFrozen);
       })();
     </script>
   </body>
