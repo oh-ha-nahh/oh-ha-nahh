@@ -380,15 +380,15 @@
 </style>
   </head>
   <body>
-    <nav class="top-nav">
+        <nav class="top-nav">
       <a class="top-nav-brand" href="https://oh-ha-nahh.github.io/oh-ha-nahh/">
         🎹 oh-ha-nahh · Bench Notes
       </a>
       <div class="nav-dropdown" id="navMenu">
-        <button class="nav-dropbtn" onclick="document.getElementById('navMenu').classList.toggle('open')">
+        <button type="button" class="nav-dropbtn" id="navBtn" aria-expanded="false" aria-controls="navDropdown">
           ☰ Menu ▾
         </button>
-        <div class="nav-dropdown-content">
+        <div class="nav-dropdown-content" id="navDropdown">
           <div class="nav-section-label">Navigation</div>
           <a href="https://oh-ha-nahh.github.io/oh-ha-nahh/">🏠 Main Profile Page</a>
           <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/">🔩 NY Steinway Fastener Guide</a>
@@ -436,13 +436,38 @@
     </footer>
 
     <script>
-      document.addEventListener('click', function(e) {
+      (function() {
         const menu = document.getElementById('navMenu');
-        if (menu && !menu.contains(e.target)) {
-          menu.classList.remove('open');
+        const btn = document.getElementById('navBtn');
+
+        function setMenuOpen(isOpen) {
+          if (!menu || !btn) return;
+          menu.classList.toggle('open', isOpen);
+          btn.setAttribute('aria-expanded', String(isOpen));
         }
-      });
-          (function() {
+
+        if (btn) {
+          btn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            setMenuOpen(!menu.classList.contains('open'));
+          });
+        }
+
+        document.addEventListener('click', function(e) {
+          if (menu && !menu.contains(e.target)) {
+            setMenuOpen(false);
+          }
+        });
+
+        document.addEventListener('keydown', function(e) {
+          if (e.key === 'Escape' && menu && menu.classList.contains('open')) {
+            setMenuOpen(false);
+            if (btn) btn.focus();
+          }
+        });
+      })();
+
+      (function() {
         let audioCtx = null;
         let osc = null;
         let gain = null;
@@ -541,6 +566,6 @@
 
         toggleBtn.addEventListener('click', () => isRinging ? stopTone() : startTone());
       })();
-</script>
+    </script>
   </body>
 </html>
