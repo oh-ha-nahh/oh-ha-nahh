@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/pianopiano.gif" alt="Dark concert hall grand piano with rain and green sparks" width="100%" />
+  <img src="./assets/pianopiano_bw_sparkles_rounded.gif" alt="Dark concert hall grand piano with rain and green sparks" width="100%" />
 </p>
 
 <br>
